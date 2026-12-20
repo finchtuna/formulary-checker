@@ -1,0 +1,8 @@
+=== Verifying plan: medi_cal_rx ===
+  Layer 1 (Schema & Catalog Integrity):   PASS
+  Layer 2 (Route-Leak & Rule Safety):     PASS
+  Layer 3 (Clinical Spot-Checks & JS):    PASS
+
+=== Negative Guardrail Test (Injected Route Leak + Status Contradiction) ===
+  CAUGHT: [t2dm-metformin-hcl-ir-standard-er] 0 No-PA NDCs but status=no_pa
+  CAUGHT: [asthma-albuterol-sulfate-hfa-nebulizer] Asthma route leak: QNASL 80 MCG NASAL SPRAY

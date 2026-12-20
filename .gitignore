@@ -1,0 +1,7 @@
+# Raw DHCS source files (re-download from medi-calrx.dhcs.ca.gov per README)
+data/raw/
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulary Quick-Check</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-left">
+        <span class="title">Formulary Quick-Check</span>
+        <span class="meta-text" id="dataMeta"></span>
+      </div>
+      <button type="button" class="print-btn" id="printBtn">Print Cheat Sheet</button>
+    </header>
+
+    <section class="controls" aria-label="Formulary controls">
+      <div class="control-row">
+        <div class="field">
+          <label for="planSelect">Coverage</label>
+          <select id="planSelect"></select>
+        </div>
+        <div class="field">
+          <label for="diseaseSelect">Disease State</label>
+          <select id="diseaseSelect"></select>
+        </div>
+        <div class="field field-search">
+          <label for="searchInput">Quick Lookup <span class="kbd">/</span></label>
+          <input type="search" id="searchInput" autocomplete="off" placeholder="Drug name, brand, or NDC..." />
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="pills" id="statusPills"></div>
+        <select id="classSelect" class="class-select" aria-label="Filter by drug class"></select>
+      </div>
+    </section>
+
+    <div id="pearlSlot"></div>
+    <main id="listRoot"></main>
+    <footer class="footer" id="footerMeta"></footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="plans/registry.js"></script>
+  <script src="plans/generated/medi_cal_rx.js"></script>
+  <script src="plans/generated/medi_cal_rx_all_generics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
